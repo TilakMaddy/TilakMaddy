@@ -1,40 +1,72 @@
-Hi 👋 My name is Tilak
-======================
+<h1 align="center">Hey, I'm Tilak 👋</h1>
 
-I am an engineer :) 
+<p align="center">
+  <b>I build and run infrastructure that teams stop worrying about.</b><br/>
+  Platform &amp; infrastructure engineer · Kubestronaut · ex-Cyfrin, ex-Siemens<br/>
+  <sub>You'll find me as <b>oatmilk</b> around the internet. And yes, I love the drink.</sub>
+</p>
+
+<p align="center">
+  <a href="https://oatmilk.work"><img src="https://img.shields.io/badge/oatmilk.work-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://oatmilk.work/hire"><img src="https://img.shields.io/badge/Hire_me-14b8a6?style=for-the-badge&logo=handshake&logoColor=white" alt="Hire me"/></a>
+  <a href="https://www.dropbox.com/scl/fi/dn00920t7y67igydols60/Tilak_Madichetti_CV.pdf?rlkey=hwos6rzkf6ry3go8tdumendo6&st=y6bmzk8o&dl=0"><img src="https://img.shields.io/badge/Resume-PDF-0891b2?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+  <a href="https://www.linkedin.com/in/tilak-madichetti-662015198/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xOC4zMzUgMTguMzM5SDE1LjY3di00LjE3N2MwLS45OTYtLjAyLTIuMjc4LTEuMzktMi4yNzgtMS4zODkgMC0xLjYwMSAxLjA4NC0xLjYwMSAyLjIwNXY0LjI1aC0yLjY2NlY5Ljc1aDIuNTZ2MS4xN2guMDM1Yy4zNTgtLjY3NCAxLjIyOC0xLjM4NyAyLjUyOC0xLjM4NyAyLjcgMCAzLjIgMS43NzggMy4yIDQuMDkxdjQuNzE1ek03LjAwMyA4LjU3NWExLjU0NiAxLjU0NiAwIDAxLTEuNTQ4LTEuNTQ5IDEuNTQ4IDEuNTQ4IDAgMTExLjU0NyAxLjU0OXptMS4zMzYgOS43NjRINS42NjZWOS43NUg4LjM0djguNTg5ek0xOS42NyAzSDQuMzI5QzMuNTkzIDMgMyAzLjU4IDMgNC4yOTd2MTUuNDA2QzMgMjAuNDIgMy41OTQgMjEgNC4zMjggMjFoMTUuMzM4QzIwLjQgMjEgMjEgMjAuNDIgMjEgMTkuNzAzVjQuMjk3QzIxIDMuNTggMjAuNCAzIDE5LjY2NiAzaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+  <a href="https://x.com/tilakmadichetti"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:tilak.madichetti@gmail.com"><img src="https://img.shields.io/badge/Email-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 > [!CAUTION]
-> Someone is impersonating me on X. My account is [@TilakMadichetti](https://x.com/tilakmadichetti) which I have verified with my national ID.
-> If you get a DM from me, check that it's from that exact handle.
+> Someone is impersonating me on X. My only account is [@TilakMadichetti](https://x.com/tilakmadichetti), verified with my national ID. If a DM claims to be from me, check the handle.
 
+## A bit about me
 
-## Resume
+I've been hooked on computers since I picked up a Java book at 13. These days I design, build and run Kubernetes platforms, and I care a lot about keeping them secure.
 
-[Dropbox link to PDF](https://www.dropbox.com/scl/fi/dn00920t7y67igydols60/Tilak_Madichetti_CV.pdf?rlkey=hwos6rzkf6ry3go8tdumendo6&st=y6bmzk8o&dl=0)
+Most recently I spent two years at [**Cyfrin**](https://www.cyfrin.io/). I started out as a community contributor sending PRs to [Aderyn](https://github.com/Cyfrin/aderyn), and they hired me to work on it full-time. I worked on smart-contract compilers and static analyzers in Rust before AI made it cool, then moved to the full-stack team and shipped features to millions of monthly visitors on a platform with 100k users. Before that I was a research engineer at **Siemens**, where I built the first in-house version-control tooling for their graph database.
 
-### Projects I worked on, at [Cyfrin](https://www.cyfrin.io/)
+**Right now I'm independent and open to work:** full-time DevOps, SRE, platform or cloud infrastructure roles, contracts, part-time work, or one-off Kubernetes security reviews. Have a look at [what I can help with](https://oatmilk.work/hire), [book a quick chat](https://cal.com/tilak-madichetti/quick-chat) or [email me](mailto:tilak.madichetti@gmail.com).
 
-I was hired to work on Aderyn full-time based on open source contributions I made back in 2023 as a Cyfrin community member. Later, I got a chance to join the platform engineering team and worked on multiple end to end on full-stack features in collaboration with design & product team, marketing team and sales. Together, we built some amazing products for the blockchain ecosystem. The team was spread worldwide and we worked fully remote.
+| | Role | When |
+| --- | --- | --- |
+| 🥛 **Independent** | Infrastructure | Sep 2026 – now |
+| 🛡️ [**Cyfrin**](https://www.cyfrin.io/) | Software Engineer | Jul 2024 – Jul 2026 |
+| 🏭 [**Siemens**](https://www.siemens.com/) | Research Engineer | Jun 2023 – Jul 2024 |
 
-Checkout 👇 
+## ⭐ Things I've built
 
-- [Aderyn](https://github.com/Cyfrin/aderyn) - (Ex-maintainer) Open source compiler static analysis tool for EVM smart contracts, written in Rust (pre AI).
-- [Cygent](https://cygent.dev/) - Multi-tenant AI agent runtime for businesses to scan & secure smart contract code.
-- [Updraft](https://updraft.cyfrin.io/courses) - Official education partner of ethereum.org
-- [Profiles](https://profiles.cyfrin.io/u/heavenz52) - One Cyfrin Profile for all products (Updraft, Codehawks, Solodit)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/TilakMaddy/hyperindex-openinfra">HyperIndex OpenInfra</a></h3>
+      A free, self-hosted alternative to Envio's HyperIndex hosted service, aiming for full feature parity. Talos, Flux, CloudNativePG, Envoy Gateway, S3 backups and Grafana, all in your own AWS account. It saved me $1000/mo. <a href="https://oatmilk.work/writing/self-hosting-envio-hyperindex">Read the story</a>.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/oatlabs/terraform-aws-k8s-lima">k8s Lima</a></h3>
+      My Terraform module for bootstrapping and managing multiple Talos Kubernetes clusters on AWS, published on the <a href="https://registry.terraform.io/modules/oatlabs/k8s-lima/aws/latest">Terraform Registry</a>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Cyfrin/aderyn">Aderyn</a></h3>
+      Open-source static analyzer for Solidity smart contracts, written in Rust. I was a maintainer.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://cygent.dev/">Cygent</a></h3>
+      A multi-tenant AI agent runtime that lets businesses scan and secure their smart-contract code.
+    </td>
+  </tr>
+</table>
 
-### Leisure contributions
+**Also:**
+[Updraft](https://updraft.cyfrin.io/courses), the official education partner of ethereum.org ·
+[Cyfrin Profiles](https://profiles.cyfrin.io/u/heavenz52), one account across Updraft, CodeHawks and Solodit ·
+[Solar](https://github.com/paradigmxyz/solar/pulls?q=is%3Apr++author%3ATilakMaddy), AST validation in Paradigm's Solidity compiler ·
+[CodeHawks](https://codehawks.cyfrin.io/contests), where I reported vulnerabilities in DeFi protocols ·
+and [the coolest Neovim config](https://github.com/TilakMaddy/nvim-config), obviously.
 
-- [Solar](https://github.com/paradigmxyz/solar/pulls?q=is%3Apr++author%3ATilakMaddy) - Abstract Syntax Tree validation in the Solidity compiler. (Pre AI)
-- [Codehawks](https://codehawks.cyfrin.io/contests) - Reported security vulnerabilities in DeFi protocols (Pre AI)
-- [k8s Lima](https://registry.terraform.io/modules/oatlabs/k8s-lima/aws/latest) - Terraform module for multi Talos cluster bootstrap and management
-- [The Coolest Neovim Config](https://github.com/TilakMaddy/nvim-config) - Open sourced my personal neovim config.
+## 🎓 Certifications
 
-### Platform Engineer's Toolkit
-
-Helping engineers build, manage and scale backends at [Oat Labs](https://github.com/oatlabs). 
-
-I am [KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/), [KCSA](https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/), [CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/), [CKAD](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) and [CKS](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) certified by CNCF (Cloud Native Computing Foundation), subsidiary of The Linux Foundation.
+I passed all five CNCF Kubernetes exams, which makes me a [Kubestronaut](https://oatmilk.work/writing/become-a-kubestronaut): [KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/), [KCSA](https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/), [CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/), [CKAD](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) and [CKS](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/). Click a badge to verify it on [Credly](https://www.credly.com/users/tilak-madichetti).
 
 <table>
   <tr>
@@ -66,51 +98,58 @@ I am [KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-
   </tr>
 </table>
 
-### Consultancy
+## 💬 What people say
 
-Email me at `tilak.madichetti@gmail.com`
+> Tilak is **one of the best Rust developers I know** and was **the main force behind our static analyzer**.
+>
+> — [0Kage.eth](https://x.com/0kage_eth/status/2122197875346256187), Lead Security Researcher, Cyfrin
 
-### Homelab
+> At Cyfrin, **he was crucial in building out our open sourced tooling and platform**, and we shuffled him around projects due to changing priorities, and he was able to pick them all up quickly. **Highly recommend Tilak.**
+>
+> — [Patrick Collins](https://www.linkedin.com/in/tilak-madichetti-662015198/details/recommendations/), Former CEO, Cyfrin
 
-- Built a personal homelab on bare metal to self host apps, DNS servers, databases, SSO identity providers, certificate signers, and much more. I also integrated a monitoring and observability stack.
+> If you're looking for an engineer to help you **scale up your systems and secure them** slide into Tilak's DMs.
+>
+> — [Mike](https://x.com/htmleverything/status/2121973862157930536), Head of Engineering, Cyfrin
 
-- Coolify(PaaS), Cloudflared, PiHole, Tailscale, Traefik, Grafana, Loki, Alloy, Tempo, Prometheus, NodeExporter, cAdvisor, Uptime Kuma, Gotify, Authentik, Keycloak.
+More on [oatmilk.work](https://oatmilk.work).
 
-### My DevOps Tech Stack
+## ✍️ Writing
 
-- Cloud Infrastructure: AWS (EC2, VPC, IAM, S3)
-- Infrastructure as Code: Terraform
-- Kubernetes OS: Talos Linux
-- GitOps: Flux CD
-- Ingress / Gateway: Envoy Gateway (Gateway API)
-- TLS / Certificates: cert-manager
-- DNS Management: external-dns, Cloudflare
-- Database: PostgreSQL, CloudNativePG
-- Backup & WAL Archiving: barman-cloud, S3
-- Secret Management: 1Password, External Secrets Operator
-- Secret Refresh: Reloader
-- Observability: Prometheus, Grafana, Loki, Tempo, Alloy, kube-prometheus-stack
-- Policy / Governance: Kyverno
-- Deployment Automation: Keel
-- Networking / Security: AWS load balancers, IP allowlisting, TLS passthrough
-- Custom Operators: kube-builder (Golang)
+- [I saved $1000/mo by using Claude to recreate Envio's HyperIndex hosted service](https://oatmilk.work/writing/self-hosting-envio-hyperindex)
+- [Cultivating the right mindset to become a Kubestronaut](https://oatmilk.work/writing/become-a-kubestronaut)
+- [The Joy of deploying to Kubernetes for Docker captains](https://oatmilk.work/writing/joy-of-deploying-to-kubernetes)
+- [How I design Kubernetes solutions and make trade-offs](https://x.com/tilakmadichetti/status/2100194145164054533), a thread on X with 5k+ views
 
-See how I used them in these projects.
+## 🧰 Toolbox
 
-| Projects  | Description |
-| ------------- | ------------- |
-| [OpenInfra](https://github.com/TilakMaddy/hyperindex-openinfra) | A clone of enterprise features offered by a commercial product offering.|
-| [k8s Lima](https://github.com/oatlabs/terraform-aws-k8s-lima) | My Terraform module to bootstrap Talos Kubernetes (Multi-Cluster management Solution)|
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,terraform,aws,go,rust,postgres,prometheus,grafana,cloudflare,linux,docker,solidity,neovim&perline=13" alt="Kubernetes, Terraform, AWS, Go, Rust, PostgreSQL, Prometheus, Grafana, Cloudflare, Linux, Docker, Solidity, Neovim"/>
+</p>
 
-My X Post where I have documented detailed write-up showing my thought process in how I design Kubernetes solutions and make trade-offs based on the needs. Check it out [here](https://x.com/tilakmadichetti/status/2100194145164054533). 5k+ impressions
+| Area | What I reach for |
+| --- | --- |
+| Cloud &amp; IaC | AWS (EC2, VPC, IAM, S3, load balancers), Terraform |
+| Kubernetes | Talos Linux, Flux CD (GitOps), Keel, Kyverno, custom operators with kubebuilder (Go) |
+| Networking &amp; TLS | Envoy Gateway (Gateway API), cert-manager, external-dns, Cloudflare, IP allowlisting, TLS passthrough |
+| Data | PostgreSQL, CloudNativePG, barman-cloud backups and WAL archiving to S3 |
+| Secrets | 1Password, External Secrets Operator, Reloader |
+| Observability | Prometheus, Grafana, Loki, Tempo, Alloy, kube-prometheus-stack |
 
-### Github Stats
+You can see most of this running together in [OpenInfra](https://github.com/TilakMaddy/hyperindex-openinfra) and [k8s Lima](https://github.com/oatlabs/terraform-aws-k8s-lima).
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=tilakmaddy)
+**🏠 Homelab:** I also run a bare-metal homelab where I self-host apps, DNS, databases, SSO and my own certificate authority, with full monitoring on top: Coolify, Cloudflared, Pi-hole, Tailscale, Traefik, Authentik, Keycloak, Grafana, Loki, Tempo, Alloy, Prometheus, Node Exporter, cAdvisor, Uptime Kuma and Gotify.
 
-<a href="http://www.github.com/tilakmaddy"><img src="https://github-stats-extended.vercel.app/api?username=tilakmaddy&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=6366f1&bg_color=0f172a&hide_border=true&show_icons=true" alt="tilakmaddy's GitHub stats" /></a>
+## 📊 GitHub stats
 
-### Socials
+<a href="https://github.com/tilakmaddy">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=tilakmaddy&show_icons=true&count_private=true&hide_border=true&title_color=22d3ee&text_color=e2e8f0&icon_color=818cf8&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=tilakmaddy&show_icons=true&count_private=true&hide_border=true&title_color=0891b2&text_color=1f2937&icon_color=6366f1&bg_color=ffffff" />
+    <img src="https://github-stats-extended.vercel.app/api?username=tilakmaddy&show_icons=true&count_private=true&hide_border=true&title_color=0891b2&text_color=1f2937&icon_color=6366f1&bg_color=ffffff" alt="Tilak's GitHub stats" />
+  </picture>
+</a>
 
-<a href="https://www.github.com/tilakmaddy" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" /></picture></a>&nbsp;&nbsp;<a href="https://tilakmaddy.hashnode.dev" target="_blank" rel="noreferrer"><picture><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" width="32" height="32" alt="Hashnode" /></picture></a>&nbsp;&nbsp;<a href="https://www.stackoverflow.com/users/4546390/tilak-madichetti" target="_blank" rel="noreferrer"><picture><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" alt="Stack Overflow" /></picture></a>&nbsp;&nbsp;<a href="https://www.x.com/tilakmadichetti" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" alt="X (Twitter)" /></picture></a>
+![Profile views](https://komarev.com/ghpvc/?username=tilakmaddy&color=0891b2&style=flat-square)
 
+<p align="center"><sub>Thanks for stopping by 🥛 Also on <a href="https://tilakmaddy.hashnode.dev">Hashnode</a> and <a href="https://www.stackoverflow.com/users/4546390/tilak-madichetti">Stack Overflow</a>.</sub></p>
