@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>I build and run infrastructure that teams stop worrying about.</b><br/>
-  Platform &amp; infrastructure engineer · Kubestronaut · ex-Cyfrin, ex-Siemens<br/>
+  Platform &amp; infrastructure engineer · CNCF Kubestronaut · ex-Cyfrin, ex-Siemens<br/>
   <sub>You'll find me as <b>oatmilk</b> around the internet. And yes, I love the drink.</sub>
 </p>
 
