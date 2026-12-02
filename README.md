@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://oatmilk.work"><img src="https://img.shields.io/badge/oatmilk.work-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://oatmilk.work"><img src="https://img.shields.io/badge/oatmilk.work-155eef?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://oatmilk.work/hire"><img src="https://img.shields.io/badge/Hire_me-14b8a6?style=for-the-badge&logo=handshake&logoColor=white" alt="Hire me"/></a>
-  <a href="https://www.dropbox.com/scl/fi/dn00920t7y67igydols60/Tilak_Madichetti_CV.pdf?rlkey=hwos6rzkf6ry3go8tdumendo6&st=y6bmzk8o&dl=0"><img src="https://img.shields.io/badge/Resume-PDF-0891b2?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+  <a href="https://www.dropbox.com/scl/fi/dn00920t7y67igydols60/Tilak_Madichetti_CV.pdf?rlkey=hwos6rzkf6ry3go8tdumendo6&st=y6bmzk8o&dl=0"><img src="https://img.shields.io/badge/Resume-0891b2?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
   <a href="https://www.linkedin.com/in/tilak-madichetti-662015198/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xOC4zMzUgMTguMzM5SDE1LjY3di00LjE3N2MwLS45OTYtLjAyLTIuMjc4LTEuMzktMi4yNzgtMS4zODkgMC0xLjYwMSAxLjA4NC0xLjYwMSAyLjIwNXY0LjI1aC0yLjY2NlY5Ljc1aDIuNTZ2MS4xN2guMDM1Yy4zNTgtLjY3NCAxLjIyOC0xLjM4NyAyLjUyOC0xLjM4NyAyLjcgMCAzLjIgMS43NzggMy4yIDQuMDkxdjQuNzE1ek03LjAwMyA4LjU3NWExLjU0NiAxLjU0NiAwIDAxLTEuNTQ4LTEuNTQ5IDEuNTQ4IDEuNTQ4IDAgMTExLjU0NyAxLjU0OXptMS4zMzYgOS43NjRINS42NjZWOS43NUg4LjM0djguNTg5ek0xOS42NyAzSDQuMzI5QzMuNTkzIDMgMyAzLjU4IDMgNC4yOTd2MTUuNDA2QzMgMjAuNDIgMy41OTQgMjEgNC4zMjggMjFoMTUuMzM4QzIwLjQgMjEgMjEgMjAuNDIgMjEgMTkuNzAzVjQuMjk3QzIxIDMuNTggMjAuNCAzIDE5LjY2NiAzaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
-  <a href="https://x.com/tilakmadichetti"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://x.com/tilakmadichetti"><img src="https://img.shields.io/badge/X-27272a?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="mailto:tilak.madichetti@gmail.com"><img src="https://img.shields.io/badge/Email-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
