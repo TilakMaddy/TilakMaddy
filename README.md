@@ -34,35 +34,64 @@ Most recently I spent two years at [**Cyfrin**](https://www.cyfrin.io/). I start
 
 ## ⭐ Things I've built
 
+### My own projects
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/TilakMaddy/hyperindex-openinfra">HyperIndex OpenInfra</a></h3>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/TilakMaddy/hyperindex-openinfra">HyperIndex OpenInfra</a></b><br/>
       A free, self-hosted alternative to Envio's HyperIndex hosted service, aiming for full feature parity. Talos, Flux, CloudNativePG, Envoy Gateway, S3 backups and Grafana, all in your own AWS account. It saved me $1000/mo. <a href="https://oatmilk.work/writing/self-hosting-envio-hyperindex">Read the story</a>.
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/oatlabs/terraform-aws-k8s-lima">k8s Lima</a></h3>
-      My Terraform module for bootstrapping and managing multiple Talos Kubernetes clusters on AWS, published on the <a href="https://registry.terraform.io/modules/oatlabs/k8s-lima/aws/latest">Terraform Registry</a>.
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/oatlabs/terraform-aws-k8s-lima">k8s Lima</a></b><br/>
+      A Terraform module for bootstrapping and managing multiple Talos Kubernetes clusters on AWS, published on the <a href="https://registry.terraform.io/modules/oatlabs/k8s-lima/aws/latest">Terraform Registry</a>.
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Cyfrin/aderyn">Aderyn</a></h3>
-      Open-source static analyzer for Solidity smart contracts, written in Rust. I was a maintainer.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://cygent.dev/">Cygent</a></h3>
-      A multi-tenant AI agent runtime that lets businesses scan and secure their smart-contract code.
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/TilakMaddy/nvim-config">Neovim config</a></b><br/>
+      My personal Neovim setup, open-sourced. Pretty sure it's the coolest one out there.
     </td>
   </tr>
 </table>
 
-**Also:**
-[Updraft](https://updraft.cyfrin.io/courses), the official education partner of ethereum.org ·
-[Cyfrin Profiles](https://profiles.cyfrin.io/u/heavenz52), one account across Updraft, CodeHawks and Solodit ·
-[Solar](https://github.com/paradigmxyz/solar/pulls?q=is%3Apr++author%3ATilakMaddy), AST validation in Paradigm's Solidity compiler ·
-[CodeHawks](https://codehawks.cyfrin.io/contests), where I reported vulnerabilities in DeFi protocols ·
-and [the coolest Neovim config](https://github.com/TilakMaddy/nvim-config), obviously.
+### At Cyfrin
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Cyfrin/aderyn">Aderyn</a></b><br/>
+      Open-source static analyzer for Solidity smart contracts, written in Rust. I was a maintainer.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://cygent.dev/">Cygent</a></b><br/>
+      A multi-tenant AI agent runtime that lets businesses scan and secure their smart-contract code.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://updraft.cyfrin.io/courses">Updraft</a></b><br/>
+      Cyfrin's course platform and the official education partner of ethereum.org.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://profiles.cyfrin.io/u/heavenz52">Cyfrin Profiles</a></b><br/>
+      One Cyfrin account across Updraft, CodeHawks and Solodit.
+    </td>
+  </tr>
+</table>
+
+### Contributions and security research
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/paradigmxyz/solar/pulls?q=is%3Apr++author%3ATilakMaddy">Solar</a></b><br/>
+      Abstract syntax tree validation in Paradigm's Solidity compiler, written in Rust.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://codehawks.cyfrin.io/contests">CodeHawks</a></b><br/>
+      Security research: I reported vulnerabilities in DeFi protocols in audit competitions.
+    </td>
+  </tr>
+</table>
 
 ## 🎓 Certifications
 
