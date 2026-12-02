@@ -108,6 +108,10 @@ I passed all five CNCF Kubernetes exams, which makes me a [Kubestronaut](https:/
 >
 > — [Patrick Collins](https://www.linkedin.com/in/tilak-madichetti-662015198/details/recommendations/), Former CEO, Cyfrin
 
+> I worked with Tilak at Cyfrin, and **the thing that stood out most was his curiosity**. He learns quickly, and not just when the job requires it. [...] **I'd recommend Tilak to any team.** He's a solid engineer today, and his curiosity means he keeps getting better.
+>
+> — [Craig Betterly](https://www.linkedin.com/in/tilak-madichetti-662015198/details/recommendations/), Senior Full-Stack Engineer, Cyfrin
+
 > If you're looking for an engineer to help you **scale up your systems and secure them** slide into Tilak's DMs.
 >
 > — [Mike](https://x.com/htmleverything/status/2121973862157930536), Head of Engineering, Cyfrin
@@ -152,4 +156,4 @@ You can see most of this running together in [OpenInfra](https://github.com/Tila
 
 ![Profile views](https://komarev.com/ghpvc/?username=tilakmaddy&color=0891b2&style=flat-square)
 
-<p align="center"><sub>Thanks for stopping by 🥛 Also on <a href="https://tilakmaddy.hashnode.dev">Hashnode</a> and <a href="https://www.stackoverflow.com/users/4546390/tilak-madichetti">Stack Overflow</a>.</sub></p>
+<p align="center"><sub>Thanks for stopping by 🥛 Also on <a href="https://www.stackoverflow.com/users/4546390/tilak-madichetti">Stack Overflow</a>.</sub></p>
