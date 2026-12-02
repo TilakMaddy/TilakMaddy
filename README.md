@@ -34,7 +34,7 @@ Checkout 👇
 
 Helping engineers build, manage and scale backends at [Oat Labs](https://github.com/oatlabs). 
 
-I am [KCNA](https://www.cncf.io/training/certification/kcna/), [KCSA](https://www.cncf.io/training/certification/kcsa/), [CKA](https://www.cncf.io/training/certification/cka/), [CKAD](https://www.cncf.io/training/certification/ckad/) and [CKS](https://www.cncf.io/training/certification/cks/) certified by CNCF (Cloud Native Computing Foundation), subsidiary of The Linux Foundation.
+I am [KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/), [KCSA](https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/), [CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/), [CKAD](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) and [CKS](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/) certified by CNCF (Cloud Native Computing Foundation), subsidiary of The Linux Foundation.
 
 <table>
   <tr>
