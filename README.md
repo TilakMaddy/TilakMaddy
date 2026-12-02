@@ -34,7 +34,7 @@ Checkout 👇
 
 Helping engineers build, manage and scale backends at [Oat Labs](https://github.com/oatlabs). 
 
-I am [KCNA](https://www.credly.com/badges/d443def4-1dc9-4b0e-837e-2897d6bada7f), [KCSA](https://www.credly.com/badges/08646cf2-62cd-412a-abfa-ce1e4e181013), [CKA](https://www.credly.com/badges/ec1f22c4-1a8f-477c-9bba-16bdfdfaab9f), [CKAD](https://www.credly.com/badges/8d973f57-1246-4f49-8355-4f57786e1a07) and [CKS](https://www.credly.com/badges/8defa029-ec82-438d-a820-c3af87f23e39) certified by CNCF (Cloud Native Computing Foundation), subsidiary of The Linux Foundation.
+I am [KCNA](https://www.cncf.io/training/certification/kcna/), [KCSA](https://www.cncf.io/training/certification/kcsa/), [CKA](https://www.cncf.io/training/certification/cka/), [CKAD](https://www.cncf.io/training/certification/ckad/) and [CKS](https://www.cncf.io/training/certification/cks/) certified by CNCF (Cloud Native Computing Foundation), subsidiary of The Linux Foundation.
 
 <table>
   <tr>
