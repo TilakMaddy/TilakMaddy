@@ -15,9 +15,6 @@
   <a href="mailto:tilak.madichetti@gmail.com"><img src="https://img.shields.io/badge/Email-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-> [!CAUTION]
-> Someone is impersonating me on X. My only account is [@TilakMadichetti](https://x.com/tilakmadichetti), verified with my national ID. If a DM claims to be from me, check the handle.
-
 ## A bit about me
 
 I've been hooked on computers since I picked up a Java book at 13. These days I design, build and run Kubernetes platforms, and I care a lot about keeping them secure.
